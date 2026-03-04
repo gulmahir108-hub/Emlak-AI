@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f5f0e8;
+  --clay: #c4785a;
+  --dark: #1a1614;
+  --sand: #d4c4a8;
+}
+
+html,
+body {
+  background: radial-gradient(circle at 10% 10%, #fff8ed 0%, var(--cream) 45%, #efe4d3 100%);
+  color: var(--dark);
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-dm-sans), sans-serif;
+}
+
+.glass-card {
+  background: rgba(255, 252, 247, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(196, 120, 90, 0.18);
+}
